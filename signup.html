@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fa" data-theme="light" dir="rtl">
+
+
+<!-- Mirrored from https://html.themiverse.com/zentic-demo/signup.html by HTTrack Website Copier/3.x [XR&CO], Thu, 24 Dec 2026 10:38:16 GMT -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zentic – AI Multipurpose Bootstrap Admin Dashboard Template</title>
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css" id="bootstrapLtr">
+  <link rel="stylesheet" href="assets/css/vendor/bootstrap.rtl.min.css" id="bootstrapRtl" disabled>
+  <link rel="stylesheet" href="assets/css/zentic.css">
+  <link rel="stylesheet" href="assets/css/zentic-icons.css">
+</head>
+
+<body>
+  <div class="auth-page">
+    <div class="auth-left">
+      <div class="auth-left-orb auth-left-orb-1"></div>
+      <div class="auth-left-orb auth-left-orb-2"></div>
+      <div class="auth-left-orb auth-left-orb-3"></div>
+      <div class="position-relative z-1">
+        <div class="auth-left-logo">
+          <a href="index.html" class="brand-link">
+            <div class="brand-icon"><img src="assets/img/logo.svg" alt="Zentic"></div>
+            <div class="brand-text">
+              <span class="brand-name">Zenti<span>c</span></span>
+            </div>
+          </a>
+        </div>
+        <h1 class="auth-tagline">The AI Platform that <span>thinks for you</span></h1>
+        <p class="auth-description">Intelligent automation · Real-time insights · Secure by design · Built for teams</p>
+        <div class="auth-feature">
+          <div class="auth-feature-icon"><i class="icon-bot fs-16"></i></div><span>GPT-4, Claude 3, Gemini & Llama
+            integrations</span>
+        </div>
+        <div class="auth-feature">
+          <div class="auth-feature-icon"><i class="icon-shield-half fs-16"></i></div><span>Enterprise security — 2FA, API
+            keys, SSO ready</span>
+        </div>
+        <div class="auth-feature">
+          <div class="auth-feature-icon"><i class="icon-zap fs-16"></i></div><span>Zentic-grade design · Pixel perfect</span>
+        </div>
+      </div>
+    </div>
+    <div class="auth-right">
+      <div class="auth-form-container">
+        <div class="auth-form-header">
+          <h2 class="auth-form-title">Create your account</h2>
+          <p class="auth-form-subtitle">Start your 14-day free trial — no credit card required</p>
+        </div>
+        <div class="d-flex gap-2 mb-3">
+          <button class="btn-zentic btn-outline justify-content-center flex-fill"><i
+              class="icon-chrome text-google-c"></i> Google</button>
+          <button class="btn-zentic btn-outline justify-content-center flex-fill"><i class="icon-github"></i>
+            GitHub</button>
+        </div>
+        <div class="auth-divider">or register with email</div>
+        <form data-validate>
+          <div class="row g-3 mb-0">
+            <div class="col-6">
+              <div class="form-group mb-0"><label class="form-label">First Name <span
+                    class="required">*</span></label><input type="text" class="form-control-zentic" placeholder="Jane"
+                  required></div>
+            </div>
+            <div class="col-6">
+              <div class="form-group mb-0"><label class="form-label">Last Name <span
+                    class="required">*</span></label><input type="text" class="form-control-zentic" placeholder="Smith"
+                  required></div>
+            </div>
+          </div>
+          <div class="form-group mt-3"><label class="form-label">Work Email <span class="required">*</span></label>
+            <div class="input-group-zentic"><span class="input-group-addon"><i class="icon-mail"></i></span><input
+                type="email" class="form-control-zentic" placeholder="jane@company.com" required></div>
+          </div>
+          <div class="form-group"><label class="form-label">Password <span class="required">*</span></label>
+            <div class="input-group-zentic"><span class="input-group-addon"><i class="icon-lock"></i></span><input
+                type="password" class="form-control-zentic" id="regPwd" placeholder="Min. 8 characters" required><span
+                class="input-group-addon input-right" data-action="toggle-pwd" data-input="regPwd" data-icon="regEye"><i
+                  class="icon-eye" id="regEye"></i></span></div>
+            <div class="d-flex gap-1 mt-2">
+              <div class="pwd-strength-bar pwd-bar-danger"></div>
+              <div class="pwd-strength-bar pwd-bar-warning"></div>
+              <div class="pwd-strength-bar pwd-bar-muted"></div>
+              <div class="pwd-strength-bar pwd-bar-muted"></div>
+            </div>
+            <div class="form-hint">Use 8+ characters with numbers and symbols</div>
+          </div>
+          <div class="form-group">
+            <div class="d-flex align-items-start gap-2"><input type="checkbox" class="form-check-input mt-1" id="terms"
+                required><label for="terms" class="form-label mb-0 pointer fs-12-5">I agree to Zentic's <a href="#"
+                  class="text-primary-c">Terms of Service</a> and <a href="#" class="text-primary-c">Privacy
+                  Policy</a></label></div>
+          </div>
+          <a href="verify-email.html" class="btn-zentic btn-ai justify-content-center w-100"><i
+              class="icon-user-plus"></i> Create Account</a>
+        </form>
+        <div class="auth-divider"></div>
+        <div class="text-center text-sm text-secondary">Already have an account? <a href="login.html"
+            class="fw-700 text-primary-c">Sign in</a></div>
+      </div>
+    </div>
+  </div>
+  <script src="assets/js/vendor/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/vendor/chart.umd.min.js"></script>
+  <script src="assets/js/zentic.js"></script>
+  <script src="assets/js/charts.js"></script>
+
+
+</body>
+
+
+<!-- Mirrored from https://html.themiverse.com/zentic-demo/signup.html by HTTrack Website Copier/3.x [XR&CO], Thu, 24 Dec 2026 10:38:16 GMT -->
+</html>

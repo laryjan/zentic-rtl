@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="fa" data-theme="light" dir="rtl">
+
+
+<!-- Mirrored from https://html.themiverse.com/zentic-demo/ai-chat.html by HTTrack Website Copier/3.x [XR&CO], Thu, 24 Dec 2026 10:32:51 GMT -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zentic – AI Multipurpose Bootstrap Admin Dashboard Template</title>
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css" id="bootstrapLtr">
+  <link rel="stylesheet" href="assets/css/vendor/bootstrap.rtl.min.css" id="bootstrapRtl" disabled>
+  <link rel="stylesheet" href="assets/css/zentic.css">
+  <link rel="stylesheet" href="assets/css/zentic-icons.css">
+</head>
+
+<body>
+  <div class="aichat-overlay" id="aichatOverlay"></div>
+  <div class="aichat-shell" id="aichatShell">
+
+    <!-- Sidebar -->
+    <aside class="aichat-sidebar" id="aichatSidebar">
+      <div class="aichat-sidebar-top">
+        <a href="index.html" class="aichat-logo brand-link" title="Back to Dashboard">
+          <div class="brand-icon"><img src="assets/img/logo.svg" alt="Zentic"></div>
+          <div class="brand-text">
+            <span class="brand-name">Zenti<span>c</span></span>
+          </div>
+        </a>
+      </div>
+
+      <nav class="aichat-nav">
+        <button class="aichat-nav-btn aichat-nav-btn-primary" id="aichatNewChatBtn">
+          <i class="icon-square-pen"></i><span>New Chat</span>
+        </button>
+        <a href="#" class="aichat-nav-btn" data-modal="searchChatModal"><i class="icon-search"></i><span>Search
+            Chat</span></a>
+        <a href="#" class="aichat-nav-btn" id="aichatSearchImagesBtn"><i class="icon-images"></i><span>Search
+            Images</span></a>
+        <a href="#" class="aichat-nav-btn" id="aichatSearchAppsBtn"><i class="icon-layout-grid"></i><span>Search
+            Apps</span></a>
+      </nav>
+
+      <div class="aichat-section">
+        <span class="aichat-section-label">Projects</span>
+        <a href="#" class="aichat-nav-btn" data-modal="newProjectModal"><i class="icon-folder-plus"></i><span>New
+            Project</span></a>
+        <a href="#" class="aichat-nav-btn" data-modal="projectViewModal"><i class="icon-piggy-bank"></i><span>Product
+            Launch</span></a>
+      </div>
+
+      <div class="aichat-section aichat-section-scroll">
+        <span class="aichat-section-label">Your Chats</span>
+        <div class="aichat-chat-list" id="aichatChatList">
+          <button class="aichat-chat-item active">Q3 Revenue Analysis</button>
+          <button class="aichat-chat-item">Product Launch Copy</button>
+          <button class="aichat-chat-item">Customer Churn Report</button>
+          <button class="aichat-chat-item">API Rate Limit Debug</button>
+          <button class="aichat-chat-item">Competitor Research</button>
+          <button class="aichat-chat-item">Onboarding Email Draft</button>
+          <button class="aichat-chat-item">Marketing Calendar Ideas</button>
+          <button class="aichat-chat-item">Support Ticket Summary</button>
+          <button class="aichat-chat-item">Model Fine-Tuning Notes</button>
+          <button class="aichat-chat-item">Weekly Standup Recap</button>
+        </div>
+      </div>
+
+      <div class="sidebar-user" id="aichatUserTrigger">
+        <img class="avatar-gen-img sidebar-user-avatar" src="assets/img/avatar/avatar-9.png" data-size="40"
+          alt="Admin User" />
+        <div class="sidebar-user-info">
+          <span class="sidebar-user-name">Admin User</span>
+          <span class="sidebar-user-role">Super Admin</span>
+        </div>
+        <button class="sidebar-user-settings" id="aichatUserBtn"><i class="icon-ellipsis-vertical"></i></button>
+        <div class="sidebar-profile-popup" id="aichatProfilePopup">
+          <div class="spp-header">
+            <div class="spp-avatar">
+              <img class="avatar-gen-img" src="assets/img/avatar/avatar-9.png" data-size="40" alt="Admin User" />
+            </div>
+            <div class="spp-info">
+              <span class="spp-name">Admin User</span>
+              <span class="spp-subtitle">Open profile settings</span>
+            </div>
+            <button class="spp-close" id="aichatProfileClose"><i class="icon-x"></i></button>
+          </div>
+          <a href="pricing.html" class="udm-upgrade">
+            <div class="udm-upgrade-icon"><i class="icon-crown"></i></div>
+            <div class="udm-upgrade-info">
+              <p class="udm-upgrade-title">Upgrade to Pro</p>
+              <p class="udm-upgrade-desc">Unlock advanced AI models & more</p>
+            </div>
+            <i class="icon-chevron-right udm-upgrade-arrow"></i>
+          </a>
+          <div class="spp-body">
+            <a href="profile.html" class="spp-item"><i class="icon-circle-user"></i> My Profile</a>
+            <a href="settings.html" class="spp-item"><i class="icon-settings"></i> Account Settings</a>
+            <a href="index.html" class="spp-item"><i class="icon-layout-dashboard"></i> Back to Dashboard</a>
+            <hr class="spp-divider">
+            <a href="login.html" class="spp-item spp-danger"><i class="icon-log-out"></i> Sign Out</a>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main -->
+    <div class="aichat-main">
+      <div class="aichat-topbar">
+        <button class="topbar-btn header-icon" id="aichatSidebarToggle" title="Toggle sidebar"><i
+            class="icon-panel-left"></i></button>
+        <div class="dropdown">
+          <button class="btn-zentic btn-white btn-sm dropdown-toggle" data-bs-toggle="dropdown" id="aichatModelBtn">
+            <span id="aichatModelLabel">GPT-4 Turbo</span> <i class="icon-chevron-down text-2xs"></i>
+          </button>
+          <ul class="dropdown-menu">
+            <li>
+              <h2 class="dropdown-header">OpenAI</h2>
+            </li>
+            <li><a class="dropdown-item aichat-model-item" href="#"><i
+                  class="icon-circle-dot dropdown-model-dot text-gpt-c"></i>GPT-4 Turbo</a></li>
+            <li><a class="dropdown-item aichat-model-item" href="#"><i
+                  class="icon-circle-dot dropdown-model-dot text-gpt-c"></i>GPT-3.5 Turbo</a></li>
+            <li>
+              <h2 class="dropdown-header">Anthropic</h2>
+            </li>
+            <li><a class="dropdown-item aichat-model-item" href="#"><i
+                  class="icon-circle-dot dropdown-model-dot text-claude-c"></i>Claude 3 Opus</a></li>
+            <li>
+              <h2 class="dropdown-header">Google</h2>
+            </li>
+            <li><a class="dropdown-item aichat-model-item" href="#"><i
+                  class="icon-circle-dot dropdown-model-dot text-google-c"></i>Gemini Ultra</a></li>
+            <li>
+              <h2 class="dropdown-header">Mistral AI</h2>
+            </li>
+            <li><a class="dropdown-item aichat-model-item" href="#"><i
+                  class="icon-circle-dot dropdown-model-dot text-orange-dark-c"></i>Mistral Large</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="aichat-body" id="aichatBody">
+        <!-- Empty state hero -->
+        <div class="aichat-hero" id="aichatHero">
+          <div class="aichat-hero-icon"><i class="icon-brain"></i></div>
+          <h1 class="aichat-hero-title">What's on the agenda today?</h1>
+        </div>
+
+        <!-- Conversation transcript (hidden until first message) -->
+        <div class="aichat-messages" id="chatMessages"></div>
+
+        <!-- Search Apps marketplace (hidden until opened) -->
+        <div class="aichat-apps-view d-none" id="aichatAppsView">
+          <div id="aichatAppsList">
+            <div class="topbar-search aichat-apps-search"><i class="icon-search search-icon"></i><input type="text"
+                class="search-input" placeholder="Search apps…" id="appsSearchInput"></div>
+
+            <div class="aichat-apps-featured-grid">
+              <div class="aichat-apps-banner aichat-apps-banner-purple">
+                <div class="aichat-apps-banner-bubble">@Adobe Photoshop add lens blur</div>
+                <div class="aichat-apps-banner-icon"><span>Ps</span></div>
+                <h2 class="aichat-apps-banner-title">Adobe Photoshop</h2>
+                <p class="aichat-apps-banner-desc">Edit, enhance, and refine images</p>
+                <button class="aichat-apps-banner-btn" data-app="photoshop">View More</button>
+              </div>
+              <div class="aichat-apps-banner aichat-apps-banner-pink">
+                <div class="aichat-apps-banner-bubble">@Adobe Photoshop add lens blur</div>
+                <div class="aichat-apps-banner-icon"><span>Ps</span></div>
+                <h2 class="aichat-apps-banner-title">Adobe Photoshop</h2>
+                <p class="aichat-apps-banner-desc">Edit, enhance, and refine images</p>
+                <button class="aichat-apps-banner-btn" data-app="photoshop">View More</button>
+              </div>
+            </div>
+
+            <div class="aichat-apps-tabs" id="aichatAppsTabs">
+              <button class="aichat-apps-tab active" data-app-tab="featured">Featured</button>
+              <button class="aichat-apps-tab" data-app-tab="lifestyle">Lifestyle</button>
+              <button class="aichat-apps-tab" data-app-tab="productivity">Productivity</button>
+              <button class="aichat-apps-tab" data-app-tab="marketing">Marketing</button>
+            </div>
+
+            <div class="aichat-apps-grid" id="aichatAppsGrid">
+              <div class="aichat-app-row" role="button" tabindex="0" data-app="photoshop" data-app-tab="featured">
+                <div class="aichat-app-icon aichat-app-icon-blue">Ps</div>
+                <div class="flex-1 min-w-0">
+                  <div class="aichat-app-name">Adobe Photoshop</div>
+                  <div class="aichat-app-desc">Edit, enhance, and refine images</div>
+                </div>
+                <i class="icon-chevron-right"></i>
+              </div>
+              <div class="aichat-app-row" role="button" tabindex="0" data-app="music" data-app-tab="featured lifestyle">
+                <div class="aichat-app-icon aichat-app-icon-pink"><i class="icon-music"></i></div>
+                <div class="flex-1 min-w-0">
+                  <div class="aichat-app-name">Apple Music</div>
+                  <div class="aichat-app-desc">Discover music and create playlists</div>
+                </div>
+                <i class="icon-chevron-right"></i>
+              </div>
+              <div class="aichat-app-row" role="button" tabindex="0" data-app="canva" data-app-tab="featured marketing">
+                <div class="aichat-app-icon aichat-app-icon-cyan"><i class="icon-palette"></i></div>
+                <div class="flex-1 min-w-0">
+                  <div class="aichat-app-name">Canva</div>
+                  <div class="aichat-app-desc">Design posts, stories, and banners</div>
+                </div>
+                <i class="icon-chevron-right"></i>
+              </div>
+              <div class="aichat-app-row" role="button" tabindex="0" data-app="figma" data-app-tab="featured productivity">
+                <div class="aichat-app-icon aichat-app-icon-purple"><i class="icon-pen-tool"></i></div>
+                <div class="flex-1 min-w-0">
+                  <div class="aichat-app-name">Figma</div>
+                  <div class="aichat-app-desc">Create diagrams, slides, and assets</div>
+                </div>
+                <i class="icon-chevron-right"></i>
+              </div>
+              <div class="aichat-app-row" role="button" tabindex="0" data-app="opentable" data-app-tab="featured lifestyle">
+                <div class="aichat-app-icon aichat-app-icon-blue"><i class="icon-utensils"></i></div>
+                <div class="flex-1 min-w-0">
+                  <div class="aichat-app-name">OpenTable</div>
+                  <div class="aichat-app-desc">Book tables at top restaurants</div>
+                </div>
+                <i class="icon-chevron-right"></i>
+              </div>
+              <div class="aichat-app-row" role="button" tabindex="0" data-app="spotify" data-app-tab="featured lifestyle">
+                <div class="aichat-app-icon aichat-app-icon-green"><i class="icon-headphones"></i></div>
+                <div class="flex-1 min-w-0">
+                  <div class="aichat-app-name">Spotify</div>
+                  <div class="aichat-app-desc">Music and podcasts, personalized for you</div>
+                </div>
+                <i class="icon-chevron-right"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- App detail -->
+          <div id="aichatAppDetail" class="d-none">
+            <div class="aichat-breadcrumb">
+              <a href="#" id="aichatAppBack">Apps</a> <i class="icon-chevron-right text-2xs"></i> <span
+                id="aichatAppDetailName">App</span>
+            </div>
+            <div class="row g-4 align-items-start">
+              <div class="col-lg-5">
+                <div class="aichat-app-icon aichat-app-icon-lg aichat-app-icon-blue mb-3" id="aichatAppDetailIcon">Ps
+                </div>
+                <h1 class="aichat-app-detail-title" id="aichatAppDetailTitle">Adobe Photoshop</h1>
+                <p class="aichat-app-detail-tagline" id="aichatAppDetailTagline">Edit, enhance, and refine images</p>
+                <button class="btn-zentic btn-ai" data-action="toast" data-type="success"
+                  data-msg="Connected successfully!" data-icon="plug"><i class="icon-plug"></i> Connect</button>
+              </div>
+              <div class="col-lg-7">
+                <div class="aichat-apps-banner-frame">
+                  <div class="aichat-apps-banner-bubble">@Adobe Photoshop add lens blur</div>
+                </div>
+              </div>
+            </div>
+            <p class="aichat-app-detail-text" id="aichatAppDetailP1">Upload any image and instantly enhance it with
+              AI-powered tools. Remove backgrounds, adjust lighting and colors, or apply creative effects like motion
+              blur, duotone, glitch, and cinematic filters in seconds.</p>
+            <p class="aichat-app-detail-text">With intuitive controls, Zentic AI adapts to your creative style while
+              delivering professional-quality results every time. No complex tools, no learning curve — just smart
+              editing powered by AI.</p>
+            <p class="aichat-app-detail-text">Seamlessly continue your work on web or mobile with a single click for
+              advanced edits and full creative freedom. Perfect for profile photos, marketing visuals, social media
+              posts, product images, and any project that needs fast, high-quality visual enhancement.</p>
+            <h2 class="aichat-app-detail-heading">Information</h2>
+            <div class="aichat-app-info-table">
+              <div class="aichat-app-info-row"><span>Category</span><span id="aichatAppDetailCategory">Design</span>
+              </div>
+              <div class="aichat-app-info-row"><span>Capabilities</span><span>Interactive</span></div>
+              <div class="aichat-app-info-row"><span>Website</span><i class="icon-square-arrow-out-up-right"></i></div>
+              <div class="aichat-app-info-row"><span>Version</span><span>1.0.0</span></div>
+              <div class="aichat-app-info-row"><span>Privacy Policy</span><i class="icon-square-arrow-out-up-right"></i>
+              </div>
+              <div class="aichat-app-info-row"><span>Terms of Service</span><i
+                  class="icon-square-arrow-out-up-right"></i></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Search Images gallery (hidden until opened) -->
+        <div class="aichat-images-view d-none" id="aichatImagesView">
+          <div class="topbar-search aichat-apps-search"><i class="icon-search search-icon"></i><input type="text"
+              class="search-input" placeholder="Describe the image you want to create…" id="imagesSearchInput"></div>
+
+          <h2 class="aichat-images-heading">Try a style on an image</h2>
+          <div class="aichat-images-style-grid">
+            <button class="aichat-style-card" data-action="toast" data-type="info" data-msg="Opening AI Headshot style…"
+              data-icon="sparkle">
+              <img src="assets/img/gallery/img-5.jpg" alt="AI Headshot">
+              <div class="aichat-style-card-info">
+                <div class="aichat-style-card-title">AI Headshot</div>
+                <div class="aichat-style-card-desc">Clean, professional studio portrait</div>
+              </div>
+            </button>
+            <button class="aichat-style-card" data-action="toast" data-type="info" data-msg="Opening Vintage 90s style…"
+              data-icon="sparkle">
+              <img src="assets/img/gallery/img-6.jpg" alt="Vintage 90s">
+              <div class="aichat-style-card-info">
+                <div class="aichat-style-card-title">Vintage 90s</div>
+                <div class="aichat-style-card-desc">Classic film camera aesthetics</div>
+              </div>
+            </button>
+            <button class="aichat-style-card" data-action="toast" data-type="info"
+              data-msg="Opening Anime Portrait style…" data-icon="sparkle">
+              <img src="assets/img/gallery/img-7.jpg" alt="Anime Portrait">
+              <div class="aichat-style-card-info">
+                <div class="aichat-style-card-title">Anime Portrait</div>
+                <div class="aichat-style-card-desc">Realistic anime-inspired character</div>
+              </div>
+            </button>
+            <button class="aichat-style-card" data-action="toast" data-type="info"
+              data-msg="Opening Cyberpunk Neon style…" data-icon="sparkle">
+              <img src="assets/img/gallery/img-8.jpg" alt="Cyberpunk Neon">
+              <div class="aichat-style-card-info">
+                <div class="aichat-style-card-title">Cyberpunk Neon</div>
+                <div class="aichat-style-card-desc">Futuristic lights and bold colors</div>
+              </div>
+            </button>
+          </div>
+
+          <h2 class="aichat-images-heading">Discover something new</h2>
+          <div class="aichat-images-tile-grid">
+            <button class="aichat-image-tile" data-action="toast" data-type="info" data-msg="Starting a new cartoon…"
+              data-icon="wand-sparkles">
+              <div class="aichat-image-tile-icon aichat-app-icon-pink"><i class="icon-wand-sparkles"></i></div>
+              <div>
+                <div class="aichat-app-name">Create a cartoon</div>
+                <div class="aichat-app-desc">Turn your photo into a fun character</div>
+              </div>
+            </button>
+            <button class="aichat-image-tile" data-action="toast" data-type="info" data-msg="Starting an album cover…"
+              data-icon="disc">
+              <div class="aichat-image-tile-icon aichat-app-icon-blue"><i class="icon-disc"></i></div>
+              <div>
+                <div class="aichat-app-name">Create an album cover</div>
+                <div class="aichat-app-desc">Music-ready artwork powered by AI</div>
+              </div>
+            </button>
+            <button class="aichat-image-tile" data-action="toast" data-type="info"
+              data-msg="Starting business graphics…" data-icon="briefcase-business">
+              <div class="aichat-image-tile-icon aichat-app-icon-purple"><i class="icon-briefcase-business"></i></div>
+              <div>
+                <div class="aichat-app-name">Business Graphics</div>
+                <div class="aichat-app-desc">Premium professional visuals for brands</div>
+              </div>
+            </button>
+            <button class="aichat-image-tile" data-action="toast" data-type="info"
+              data-msg="Starting a social media post…" data-icon="share-2">
+              <div class="aichat-image-tile-icon aichat-app-icon-cyan"><i class="icon-share-2"></i></div>
+              <div>
+                <div class="aichat-app-name">Social Media Post</div>
+                <div class="aichat-app-desc">Scroll-stopping visuals for creators</div>
+              </div>
+            </button>
+          </div>
+
+          <h2 class="aichat-images-heading">AI Smart Tools</h2>
+          <div class="aichat-images-tile-grid">
+            <button class="aichat-image-tile" data-action="toast" data-type="success" data-msg="Background removed"
+              data-icon="eraser">
+              <div class="aichat-image-tile-icon aichat-app-icon-green"><i class="icon-eraser"></i></div>
+              <div>
+                <div class="aichat-app-name">Remove Background</div>
+                <div class="aichat-app-desc">Clean cutouts with one click</div>
+              </div>
+            </button>
+            <button class="aichat-image-tile" data-action="toast" data-type="success" data-msg="Image enhanced"
+              data-icon="wand-sparkles">
+              <div class="aichat-image-tile-icon aichat-app-icon-purple"><i class="icon-wand-sparkles"></i></div>
+              <div>
+                <div class="aichat-app-name">Enhance Image</div>
+                <div class="aichat-app-desc">Sharper, clearer, high-resolution</div>
+              </div>
+            </button>
+            <button class="aichat-image-tile" data-action="toast" data-type="info" data-msg="Opening outfit options…"
+              data-icon="shirt">
+              <div class="aichat-image-tile-icon aichat-app-icon-pink"><i class="icon-shirt"></i></div>
+              <div>
+                <div class="aichat-app-name">Change Outfit</div>
+                <div class="aichat-app-desc">Try new looks instantly</div>
+              </div>
+            </button>
+            <button class="aichat-image-tile" data-action="toast" data-type="info"
+              data-msg="Opening background library…" data-icon="refresh-cw">
+              <div class="aichat-image-tile-icon aichat-app-icon-blue"><i class="icon-refresh-cw"></i></div>
+              <div>
+                <div class="aichat-app-name">Replace Background</div>
+                <div class="aichat-app-desc">Any place, any scene</div>
+              </div>
+            </button>
+          </div>
+
+          <h2 class="aichat-images-heading">My Images</h2>
+          <div class="aichat-images-my-grid">
+            <img src="assets/img/gallery/img-9.jpg" alt="Generated image">
+            <img src="assets/img/gallery/img-10.jpg" alt="Generated image">
+            <img src="assets/img/gallery/img-11.jpg" alt="Generated image">
+            <img src="assets/img/gallery/img-12.jpg" alt="Generated image">
+          </div>
+        </div>
+      </div>
+
+      <!-- Composer -->
+      <div class="aichat-composer-wrap">
+        <div class="aichat-composer">
+          <button class="aichat-suggestion" id="aichatSuggestion">
+            <i class="icon-sparkle"></i> Plan a 6-day adventure trip to Barcelona for 3 friends in October. Budget
+            friendly options preferred.
+          </button>
+          <textarea id="chatInput" class="aichat-textarea" placeholder="Message Zentic AI…" rows="1"></textarea>
+          <div class="aichat-composer-actions">
+            <div class="d-flex gap-2 align-items-center">
+              <div class="dropdown">
+                <button class="aichat-icon-btn" data-bs-toggle="dropdown" title="Add"><i class="icon-plus"></i></button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#"><i class="icon-image me-2"></i>Upload Image</a></li>
+                  <li><a class="dropdown-item" href="#"><i class="icon-file-text me-2"></i>Upload Document</a></li>
+                  <li><a class="dropdown-item" href="#"><i class="icon-link me-2"></i>Add Link</a></li>
+                  <li><a class="dropdown-item" href="#"><i class="icon-mic me-2"></i>Record Audio</a></li>
+                </ul>
+              </div>
+              <button class="aichat-pill-btn" title="Attach file"><i class="icon-paperclip"></i> Attach</button>
+              <button class="aichat-pill-btn" title="Browse the web"><i class="icon-globe"></i> Browser Prompt</button>
+            </div>
+            <div class="d-flex gap-2">
+              <button class="aichat-icon-btn" title="Voice input"><i class="icon-mic"></i></button>
+              <button class="aichat-icon-btn aichat-icon-btn-send" id="chatSendBtn" title="Send (Enter)"><i
+                  class="icon-send"></i></button>
+            </div>
+          </div>
+        </div>
+        <p class="aichat-disclaimer">AI can make mistakes — verify important information.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Search Chat Modal -->
+  <div class="zentic-modal-backdrop" id="searchChatModal">
+    <div class="zentic-modal aichat-search-modal">
+      <div class="zentic-modal-body p-0">
+        <div class="aichat-search-input-wrap">
+          <div class="topbar-search w-100"><i class="icon-search search-icon"></i><input type="text"
+              class="search-input" placeholder="Search anything…" id="chatSearchInput" autocomplete="off"></div>
+        </div>
+        <div class="aichat-search-results" id="aichatSearchResults">
+          <button class="aichat-search-item aichat-search-item-primary" id="aichatSearchNewChat" data-modal-close><i
+              class="icon-square-pen"></i> New Chat</button>
+          <div class="aichat-search-group-label" data-search-group="Today">Today</div>
+          <button class="aichat-search-item" data-modal-close data-search-title="today"><i
+              class="icon-message-square-text"></i> AI dashboard color palette</button>
+          <div class="aichat-search-group-label" data-search-group="Yesterday">Yesterday</div>
+          <button class="aichat-search-item" data-modal-close data-search-title="yesterday"><i
+              class="icon-message-square-text"></i> Pricing table UX improvement</button>
+          <button class="aichat-search-item" data-modal-close data-search-title="yesterday"><i
+              class="icon-message-square-text"></i> Dark mode UI guidelines</button>
+          <button class="aichat-search-item" data-modal-close data-search-title="yesterday"><i
+              class="icon-message-square-text"></i> Landing page copywriting</button>
+          <div class="aichat-search-group-label" data-search-group="Older">Older</div>
+          <button class="aichat-search-item" data-modal-close data-search-title="older"><i
+              class="icon-message-square-text"></i> Q3 Revenue Analysis</button>
+          <button class="aichat-search-item" data-modal-close data-search-title="older"><i
+              class="icon-message-square-text"></i> Customer Churn Report</button>
+          <button class="aichat-search-item" data-modal-close data-search-title="older"><i
+              class="icon-message-square-text"></i> API Rate Limit Debug</button>
+          <div class="aichat-search-empty d-none" id="aichatSearchEmpty">No chats found</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project View Modal -->
+  <div class="zentic-modal-backdrop" id="projectViewModal">
+    <div class="zentic-modal aichat-search-modal">
+      <div class="zentic-modal-header">
+        <h1 class="zentic-modal-title d-flex align-items-center gap-2"><i class="icon-piggy-bank text-primary-c"></i>
+          Product Launch</h1>
+        <button class="zentic-modal-close"><i class="icon-x"></i></button>
+      </div>
+      <div class="zentic-modal-body p-0">
+        <div class="aichat-search-input-wrap">
+          <div class="aichat-project-input">
+            <button class="aichat-icon-btn" title="Add"><i class="icon-plus"></i></button>
+            <input type="text" class="aichat-project-input-field" placeholder="New chat in Product Launch…"
+              id="projectChatInput" autocomplete="off">
+            <button class="aichat-icon-btn" title="Voice input"><i class="icon-mic"></i></button>
+            <button class="aichat-icon-btn aichat-icon-btn-send" id="projectChatSendBtn" title="Send"><i
+                class="icon-arrow-up"></i></button>
+          </div>
+        </div>
+        <div class="aichat-search-results">
+          <button class="aichat-project-chat-item" data-modal-close>
+            <div class="flex-1 min-w-0">
+              <div class="aichat-project-chat-title">Modern Web Design Trends</div>
+              <div class="aichat-project-chat-desc">Exploring minimal UI, bold typography, and interactive layouts in
+                2026.</div>
+            </div>
+            <span class="aichat-project-chat-date">Mar 03</span>
+          </button>
+          <button class="aichat-project-chat-item" data-modal-close>
+            <div class="flex-1 min-w-0">
+              <div class="aichat-project-chat-title">Crypto Market Basics</div>
+              <div class="aichat-project-chat-desc">Understanding blockchain, trading psychology, and risk management.
+              </div>
+            </div>
+            <span class="aichat-project-chat-date">Mar 03</span>
+          </button>
+          <button class="aichat-project-chat-item" data-modal-close>
+            <div class="flex-1 min-w-0">
+              <div class="aichat-project-chat-title">Digital Marketing Secrets</div>
+              <div class="aichat-project-chat-desc">Strategies for generating high-quality leads using social media and
+                ads.</div>
+            </div>
+            <span class="aichat-project-chat-date">Mar 03</span>
+          </button>
+          <button class="aichat-project-chat-item" data-modal-close>
+            <div class="flex-1 min-w-0">
+              <div class="aichat-project-chat-title">Startup Growth Blueprint</div>
+              <div class="aichat-project-chat-desc">Scaling a small business with smart automation and branding.</div>
+            </div>
+            <span class="aichat-project-chat-date">Mar 03</span>
+          </button>
+          <button class="aichat-project-chat-item" data-modal-close>
+            <div class="flex-1 min-w-0">
+              <div class="aichat-project-chat-title">Creative Content Strategy</div>
+              <div class="aichat-project-chat-desc">Planning short-form videos that engage and convert viewers.</div>
+            </div>
+            <span class="aichat-project-chat-date">Mar 03</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- New Project Modal -->
+  <div class="zentic-modal-backdrop" id="newProjectModal">
+    <div class="zentic-modal">
+      <div class="zentic-modal-header">
+        <h1 class="zentic-modal-title">Create Projects</h1>
+        <div class="d-flex align-items-center gap-2">
+          <button class="btn-zentic btn-ghost btn-icon btn-sm" title="Settings"><i class="icon-settings"></i></button>
+          <button class="zentic-modal-close"><i class="icon-x"></i></button>
+        </div>
+      </div>
+      <div class="zentic-modal-body">
+        <div class="form-group">
+          <div class="topbar-search w-100"><i class="icon-search search-icon"></i><input type="text"
+              class="search-input" placeholder="e.g. Copenhagen Trip" id="newProjectName"></div>
+        </div>
+        <div class="d-flex flex-wrap gap-2 mb-3" id="projectTagPicker">
+          <button class="aichat-tag active">Investing</button>
+          <button class="aichat-tag">Homework</button>
+          <button class="aichat-tag">Writing</button>
+          <button class="aichat-tag">Health</button>
+          <button class="aichat-tag">Research</button>
+          <button class="aichat-tag">Business</button>
+          <button class="aichat-tag">Design</button>
+          <button class="aichat-tag">Marketing</button>
+        </div>
+        <div class="aichat-info-box">
+          <i class="icon-star"></i>
+          <span>Projects keep chats, files, and custom instructions in one place. Use projects to stay organized and
+            focused on long-term work.</span>
+        </div>
+      </div>
+      <div class="zentic-modal-footer">
+        <button class="btn-zentic btn-ai w-100" data-action="modal-submit" data-close="newProjectModal"
+          data-type="success" data-msg="Project created!" data-icon="folder-plus">Create Projects</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/vendor/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/zentic.js"></script>
+</body>
+
+
+<!-- Mirrored from https://html.themiverse.com/zentic-demo/ai-chat.html by HTTrack Website Copier/3.x [XR&CO], Thu, 24 Dec 2026 10:32:53 GMT -->
+</html>

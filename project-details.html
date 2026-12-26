@@ -1,0 +1,1196 @@
+<!DOCTYPE html>
+<html lang="fa" data-theme="light" dir="rtl">
+
+
+<!-- Mirrored from https://html.themiverse.com/zentic-demo/project-details.html by HTTrack Website Copier/3.x [XR&CO], Thu, 24 Dec 2026 10:39:14 GMT -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zentic – AI Multipurpose Bootstrap Admin Dashboard Template</title>
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css" id="bootstrapLtr">
+  <link rel="stylesheet" href="assets/css/vendor/bootstrap.rtl.min.css" id="bootstrapRtl" disabled>
+  <link rel="stylesheet" href="assets/css/zentic.css">
+  <link rel="stylesheet" href="assets/css/zentic-icons.css">
+</head>
+
+<body>
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+  <aside class="zentic-sidebar" id="zenticSidebar">
+    <div class="sidebar-brand">
+      <a href="index.html" class="brand-link">
+        <div class="brand-icon"><img src="assets/img/logo.svg" alt="Zentic"></div>
+        <div class="brand-text">
+          <span class="brand-name">Zenti<span>c</span></span>
+        </div>
+      </a>
+      <button class="sidebar-close-btn d-lg-none" id="sidebarClose"><i class="icon-x"></i></button>
+    </div>
+    <div class="sidebar-ai-status">
+      <div class="ai-status-dot"></div>
+      <span class="ai-status-text">AI Engine Active</span>
+      <div class="ai-status-indicator"><span></span><span></span><span></span></div>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section">
+        <span class="nav-section-label">Dashboards<i class="icon-chevron-down nav-section-arrow"></i></span>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link">
+              <i class="icon-gauge nav-icon"></i>
+              <span class="nav-text">Main Dashboard</span>
+
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="ai-analytics.html" class="nav-link">
+              <i class="icon-trending-up nav-icon"></i>
+              <span class="nav-text">AI Analytics</span>
+
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="ai-models.html" class="nav-link">
+              <i class="icon-bot nav-icon"></i>
+              <span class="nav-text">AI Models</span>
+
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="ai-usage.html" class="nav-link">
+              <i class="icon-network nav-icon"></i>
+              <span class="nav-text">AI Usage</span>
+
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="ecommerce-dashboard.html" class="nav-link">
+              <i class="icon-shopping-bag nav-icon"></i>
+              <span class="nav-text">Ecommerce Dashboard</span>
+
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="crm-dashboard.html" class="nav-link">
+              <i class="icon-contact-round nav-icon"></i>
+              <span class="nav-text">CRM Dashboard</span>
+
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="project-dashboard.html" class="nav-link">
+              <i class="icon-folder-kanban nav-icon"></i>
+              <span class="nav-text">Project Dashboard</span>
+
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="hr-dashboard.html" class="nav-link">
+              <i class="icon-users-round nav-icon"></i>
+              <span class="nav-text">HR Dashboard</span>
+
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="nav-section">
+        <span class="nav-section-label">AI Workspace<i class="icon-chevron-down nav-section-arrow"></i></span>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="ai-chat.html" class="nav-link">
+              <i class="icon-bot nav-icon"></i>
+              <span class="nav-text">AI Chat</span>
+              <span class="nav-badge ai-badge">AI</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="ai-playground.html" class="nav-link">
+              <i class="icon-flask-conical nav-icon"></i>
+              <span class="nav-text">AI Playground</span>
+              <span class="nav-badge ai-badge">BETA</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="ai-agents.html" class="nav-link">
+              <i class="icon-network nav-icon"></i>
+              <span class="nav-text">AI Agents</span>
+
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="ai-workflows.html" class="nav-link">
+              <i class="icon-workflow nav-icon"></i>
+              <span class="nav-text">AI Workflows</span>
+
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="ai-prompts.html" class="nav-link">
+              <i class="icon-wand-sparkles nav-icon"></i>
+              <span class="nav-text">Prompt Library</span>
+
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="ai-training.html" class="nav-link">
+              <i class="icon-brain nav-icon"></i>
+              <span class="nav-text">Model Training</span>
+
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="ai-documents.html" class="nav-link">
+              <i class="icon-activity nav-icon"></i>
+              <span class="nav-text">AI Documents</span>
+
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="ai-api-keys.html" class="nav-link">
+              <i class="icon-key nav-icon"></i>
+              <span class="nav-text">API Keys</span>
+
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="nav-section">
+        <span class="nav-section-label">Apps<i class="icon-chevron-down nav-section-arrow"></i></span>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="calendar.html" class="nav-link">
+              <i class="icon-calendar-days nav-icon"></i>
+              <span class="nav-text">Calendar</span>
+
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="kanban.html" class="nav-link">
+              <i class="icon-layout-dashboard nav-icon"></i>
+              <span class="nav-text">Kanban</span>
+
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="chat.html" class="nav-link">
+              <i class="icon-message-square nav-icon"></i>
+              <span class="nav-text">Team Chat</span>
+              <span class="nav-count">3</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="inbox.html" class="nav-link">
+              <i class="icon-mail nav-icon"></i>
+              <span class="nav-text">Inbox</span>
+              <span class="nav-count">9</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="file-manager.html" class="nav-link">
+              <i class="icon-folder-open nav-icon"></i>
+              <span class="nav-text">File Manager</span>
+
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="nav-section">
+        <span class="nav-section-label">Users & Teams<i class="icon-chevron-down nav-section-arrow"></i></span>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="users.html" class="nav-link">
+              <i class="icon-users nav-icon"></i>
+              <span class="nav-text">Users</span>
+
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="user-detail.html" class="nav-link">
+              <i class="icon-circle-user nav-icon"></i>
+              <span class="nav-text">User Detail</span>
+
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="edit-user.html" class="nav-link">
+              <i class="icon-user-pen nav-icon"></i>
+              <span class="nav-text">Edit User</span>
+
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="team.html" class="nav-link">
+              <i class="icon-users-round nav-icon"></i>
+              <span class="nav-text">Team</span>
+
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="nav-section">
+        <span class="nav-section-label">Finance<i class="icon-chevron-down nav-section-arrow"></i></span>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="invoices.html" class="nav-link">
+              <i class="icon-file-text nav-icon"></i>
+              <span class="nav-text">Invoices</span>
+
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="invoice.html" class="nav-link">
+              <i class="icon-receipt nav-icon"></i>
+              <span class="nav-text">Invoice Detail</span>
+
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="transactions.html" class="nav-link">
+              <i class="icon-arrow-right-left nav-icon"></i>
+              <span class="nav-text">Transactions</span>
+
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="pricing.html" class="nav-link">
+              <i class="icon-tags nav-icon"></i>
+              <span class="nav-text">Pricing</span>
+
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="nav-section">
+        <span class="nav-section-label">Ecommerce<i class="icon-chevron-down nav-section-arrow"></i></span>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="ecommerce-dashboard.html" class="nav-link">
+              <i class="icon-shopping-bag nav-icon"></i>
+              <span class="nav-text">Ecommerce Dashboard</span>
+
+            </a>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="#" class="nav-link nav-dropdown-toggle">
+              <i class="icon-box nav-icon"></i>
+              <span class="nav-text">Products</span>
+              <i class="icon-chevron-down nav-dropdown-arrow"></i>
+            </a>
+            <ul class="nav-dropdown-menu">
+              <li><a href="product-list.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Product List</a></li>
+              <li><a href="add-product.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Add Product</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="#" class="nav-link nav-dropdown-toggle">
+              <i class="icon-tags nav-icon"></i>
+              <span class="nav-text">Categories</span>
+              <i class="icon-chevron-down nav-dropdown-arrow"></i>
+            </a>
+            <ul class="nav-dropdown-menu">
+              <li><a href="category-list.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Category List</a></li>
+              <li><a href="add-category.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Add Category</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="order-list.html" class="nav-link">
+              <i class="icon-shopping-cart nav-icon"></i>
+              <span class="nav-text">Orders</span>
+
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="customer-list.html" class="nav-link">
+              <i class="icon-users-round nav-icon"></i>
+              <span class="nav-text">Customers</span>
+
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="reviews.html" class="nav-link">
+              <i class="icon-star nav-icon"></i>
+              <span class="nav-text">Manage Reviews</span>
+
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="referrals.html" class="nav-link">
+              <i class="icon-handshake nav-icon"></i>
+              <span class="nav-text">Referrals</span>
+
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="ecommerce-settings.html" class="nav-link">
+              <i class="icon-store nav-icon"></i>
+              <span class="nav-text">Store Settings</span>
+
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="nav-section">
+        <span class="nav-section-label">CRM<i class="icon-chevron-down nav-section-arrow"></i></span>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="crm-dashboard.html" class="nav-link">
+              <i class="icon-briefcase-business nav-icon"></i>
+              <span class="nav-text">CRM Dashboard</span>
+
+            </a>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="#" class="nav-link nav-dropdown-toggle">
+              <i class="icon-contact-round nav-icon"></i>
+              <span class="nav-text">Leads</span>
+              <i class="icon-chevron-down nav-dropdown-arrow"></i>
+            </a>
+            <ul class="nav-dropdown-menu">
+              <li><a href="leads-list.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Leads List</a></li>
+              <li><a href="add-lead.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Add Lead</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="#" class="nav-link nav-dropdown-toggle">
+              <i class="icon-building-2 nav-icon"></i>
+              <span class="nav-text">Companies</span>
+              <i class="icon-chevron-down nav-dropdown-arrow"></i>
+            </a>
+            <ul class="nav-dropdown-menu">
+              <li><a href="companies-list.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Company List</a></li>
+              <li><a href="add-company.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Add Company</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="#" class="nav-link nav-dropdown-toggle">
+              <i class="icon-handshake nav-icon"></i>
+              <span class="nav-text">Deals</span>
+              <i class="icon-chevron-down nav-dropdown-arrow"></i>
+            </a>
+            <ul class="nav-dropdown-menu">
+              <li><a href="deals-pipeline.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Deals Pipeline</a></li>
+              <li><a href="add-deal.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Add Deal</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+      <div class="nav-section">
+        <span class="nav-section-label">Project Management<i class="icon-chevron-down nav-section-arrow"></i></span>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="project-dashboard.html" class="nav-link">
+              <i class="icon-layout-dashboard nav-icon"></i>
+              <span class="nav-text">PM Dashboard</span>
+
+            </a>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="#" class="nav-link nav-dropdown-toggle">
+              <i class="icon-folder-kanban nav-icon"></i>
+              <span class="nav-text">Projects</span>
+              <i class="icon-chevron-down nav-dropdown-arrow"></i>
+            </a>
+            <ul class="nav-dropdown-menu">
+              <li><a href="projects-list.html" class="nav-link nav-sublink d-flex align-items-center gap-2 active"><span
+                    class="nav-sub-dot"></span>Project List</a></li>
+              <li><a href="add-project.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Add Project</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="#" class="nav-link nav-dropdown-toggle">
+              <i class="icon-list-checks nav-icon"></i>
+              <span class="nav-text">Tasks</span>
+              <i class="icon-chevron-down nav-dropdown-arrow"></i>
+            </a>
+            <ul class="nav-dropdown-menu">
+              <li><a href="tasks-list.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>All Tasks</a></li>
+              <li><a href="add-task.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Add Task</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="team-workload.html" class="nav-link">
+              <i class="icon-users-round nav-icon"></i>
+              <span class="nav-text">Team Workload</span>
+
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="nav-section">
+        <span class="nav-section-label">HRM<i class="icon-chevron-down nav-section-arrow"></i></span>
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="hr-dashboard.html" class="nav-link">
+              <i class="icon-briefcase-business nav-icon"></i>
+              <span class="nav-text">HR Dashboard</span>
+
+            </a>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="#" class="nav-link nav-dropdown-toggle">
+              <i class="icon-users-round nav-icon"></i>
+              <span class="nav-text">Employees</span>
+              <i class="icon-chevron-down nav-dropdown-arrow"></i>
+            </a>
+            <ul class="nav-dropdown-menu">
+              <li><a href="employees-list.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Employee List</a></li>
+              <li><a href="add-employee.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Add Employee</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="#" class="nav-link nav-dropdown-toggle">
+              <i class="icon-building-2 nav-icon"></i>
+              <span class="nav-text">Departments</span>
+              <i class="icon-chevron-down nav-dropdown-arrow"></i>
+            </a>
+            <ul class="nav-dropdown-menu">
+              <li><a href="departments-list.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Department List</a></li>
+              <li><a href="add-department.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Add Department</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="attendance.html" class="nav-link">
+              <i class="icon-calendar-check nav-icon"></i>
+              <span class="nav-text">Attendance</span>
+
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="leave-requests.html" class="nav-link">
+              <i class="icon-calendar-x nav-icon"></i>
+              <span class="nav-text">Leave Requests</span>
+
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="payroll-list.html" class="nav-link">
+              <i class="icon-wallet nav-icon"></i>
+              <span class="nav-text">Payroll</span>
+
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="nav-section">
+        <span class="nav-section-label">Components & Pages<i class="icon-chevron-down nav-section-arrow"></i></span>
+        <ul class="nav-list">
+          <li class="nav-item has-dropdown">
+            <a href="#" class="nav-link nav-dropdown-toggle">
+              <i class="icon-puzzle nav-icon"></i>
+              <span class="nav-text">UI Components</span>
+              <i class="icon-chevron-down nav-dropdown-arrow"></i>
+            </a>
+            <ul class="nav-dropdown-menu">
+              <li><a href="ui-typography.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Typography</a></li>
+              <li><a href="ui-buttons.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Buttons</a></li>
+              <li><a href="ui-alerts.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Alerts</a></li>
+              <li><a href="ui-badges.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Badges</a></li>
+              <li><a href="ui-cards.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Cards</a></li>
+              <li><a href="ui-dropdowns.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Dropdowns</a></li>
+              <li><a href="ui-navs-tabs.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Navs & Tabs</a></li>
+              <li><a href="ui-list-group.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>List Group</a></li>
+              <li><a href="ui-pagination.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Pagination</a></li>
+              <li><a href="ui-progress.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Progress</a></li>
+              <li><a href="ui-spinners.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Spinners</a></li>
+              <li><a href="ui-toasts.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Toasts</a></li>
+              <li><a href="ui-popovers.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Popovers</a></li>
+              <li><a href="ui-tooltips.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Tooltips</a></li>
+              <li><a href="ui-breadcrumb.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Breadcrumb</a></li>
+              <li><a href="ui-button-group.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Button Group</a></li>
+              <li><a href="ui-images.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Images & Figures</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="#" class="nav-link nav-dropdown-toggle">
+              <i class="icon-bar-chart-2 nav-icon"></i>
+              <span class="nav-text">Charts</span>
+              <i class="icon-chevron-down nav-dropdown-arrow"></i>
+            </a>
+            <ul class="nav-dropdown-menu">
+              <li><a href="charts-line.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Line Charts</a></li>
+              <li><a href="charts-area.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Area Charts</a></li>
+              <li><a href="charts-bar.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Bar & Column</a></li>
+              <li><a href="charts-pie.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Pie & Donut</a></li>
+              <li><a href="charts-mixed.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Mixed Charts</a></li>
+              <li><a href="charts-scatter.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Scatter & Bubble</a></li>
+              <li><a href="charts-radar.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Radar & Polar</a></li>
+              <li><a href="charts-heatmap.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Heatmap</a></li>
+              <li><a href="charts-funnel.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Funnel & Timeline</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="#" class="nav-link nav-dropdown-toggle">
+              <i class="icon-table nav-icon"></i>
+              <span class="nav-text">Tables</span>
+              <i class="icon-chevron-down nav-dropdown-arrow"></i>
+            </a>
+            <ul class="nav-dropdown-menu">
+              <li><a href="basic-tables.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Basic Tables</a></li>
+              <li><a href="data-tables.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>DataTables</a></li>
+              <li><a href="grid-tables.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Grid JS Tables</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="#" class="nav-link nav-dropdown-toggle">
+              <i class="icon-map-pin nav-icon"></i>
+              <span class="nav-text">Maps</span>
+              <i class="icon-chevron-down nav-dropdown-arrow"></i>
+            </a>
+            <ul class="nav-dropdown-menu">
+              <li><a href="maps-leaflet.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Leaflet Maps</a></li>
+              <li><a href="maps-vector.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Vector Maps</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="#" class="nav-link nav-dropdown-toggle">
+              <i class="icon-square-check nav-icon"></i>
+              <span class="nav-text">Forms</span>
+              <i class="icon-chevron-down nav-dropdown-arrow"></i>
+            </a>
+            <ul class="nav-dropdown-menu">
+              <li><a href="basic-forms.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Basic Forms</a></li>
+              <li><a href="advanced-forms.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Advanced Forms</a></li>
+              <li><a href="form-wizard.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Form Wizard</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="#" class="nav-link nav-dropdown-toggle">
+              <i class="icon-file nav-icon"></i>
+              <span class="nav-text">Pages</span>
+              <i class="icon-chevron-down nav-dropdown-arrow"></i>
+            </a>
+            <ul class="nav-dropdown-menu">
+              <li><a href="profile.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Profile</a></li>
+              <li><a href="settings.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Settings</a></li>
+              <li><a href="reports.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Reports</a></li>
+              <li><a href="notifications-page.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Notifications</a></li>
+              <li><a href="timeline.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Timeline</a></li>
+              <li><a href="gallery.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Gallery</a></li>
+              <li><a href="faq.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>FAQ</a></li>
+              <li><a href="changelog.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Changelog</a></li>
+              <li><a href="search-results.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Search Results</a></li>
+              <li><a href="blank.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Blank Page</a></li>
+              <li><a href="all-pages.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>All Pages</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="#" class="nav-link nav-dropdown-toggle">
+              <i class="icon-shield-half nav-icon"></i>
+              <span class="nav-text">Auth & Errors</span>
+              <i class="icon-chevron-down nav-dropdown-arrow"></i>
+            </a>
+            <ul class="nav-dropdown-menu">
+              <li><a href="login.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Sign In</a></li>
+              <li><a href="signup.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Sign Up</a></li>
+              <li><a href="forgot-password.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Forgot Password</a></li>
+              <li><a href="reset-password.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Reset Password</a></li>
+              <li><a href="verify-email.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Verify Email</a></li>
+              <li><a href="two-factor.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>2FA</a></li>
+              <li><a href="lock-screen.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Lock Screen</a></li>
+              <li><a href="404.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>404 Error</a></li>
+              <li><a href="500.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>500 Error</a></li>
+              <li><a href="maintenance.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Maintenance</a></li>
+              <li><a href="coming-soon.html" class="nav-link nav-sublink d-flex align-items-center gap-2"><span
+                    class="nav-sub-dot"></span>Coming Soon</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </nav>
+    <div class="sidebar-user" id="sidebarUserTrigger">
+      <!-- <img src="assets/img/user.svg" class="avatar-gen-img" alt="Admin User" /> -->
+      <img class="avatar-gen-img sidebar-user-avatar" src="assets/img/avatar/avatar-9.png" data-size="40"
+        alt="Admin User" />
+      <div class="sidebar-user-info">
+        <span class="sidebar-user-name">Admin User</span>
+        <span class="sidebar-user-role">Super Admin</span>
+      </div>
+      <button class="sidebar-user-settings" id="sidebarUserBtn"><i class="icon-ellipsis-vertical"></i></button>
+      <!-- Sidebar profile popup -->
+      <div class="sidebar-profile-popup" id="sidebarProfilePopup">
+        <div class="spp-header">
+          <div class="spp-avatar">
+            <img class="avatar-gen-img" src="assets/img/avatar/avatar-9.png" data-size="40" alt="Admin User" />
+          </div>
+          <div class="spp-info">
+            <span class="spp-name">Admin User</span>
+            <span class="spp-subtitle">Open profile settings</span>
+          </div>
+          <button class="spp-close" id="sidebarProfileClose"><i class="icon-x"></i></button>
+        </div>
+        <div class="spp-body">
+          <a href="profile.html" class="spp-item"><i class="icon-circle-user"></i> My Profile</a>
+          <a href="settings.html" class="spp-item"><i class="icon-settings"></i> Account Settings</a>
+          <a href="notifications-page.html" class="spp-item"><i class="icon-bell"></i> Notifications</a>
+          <hr class="spp-divider">
+          <a href="login.html" class="spp-item spp-danger"><i class="icon-log-out"></i> Sign Out</a>
+        </div>
+      </div>
+    </div>
+  </aside>
+  <div class="zentic-main" id="zenticMain">
+
+    <header class="zentic-topbar">
+      <div class="topbar-left">
+        <a href="index.html" class="brand-link d-lg-none d-block">
+          <div class="brand-icon"><img src="assets/img/logo.svg" alt="Zentic"></div>
+        </a>
+        <button class="sidebar-toggle-btn" id="sidebarToggle"><i class="icon-menu"></i></button>
+
+      </div>
+      <div class="topbar-center">
+        <div class="topbar-search">
+          <i class="icon-search search-icon"></i>
+          <input type="text" class="search-input" placeholder="Search anything… (⌘K)" id="globalSearch">
+          <kbd class="search-kbd">⌘K</kbd>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <!-- Language Switcher -->
+        <div class="lang-switcher">
+          <button class="lang-btn" title="Change language">
+            <img src="assets/img/flags/us.svg" alt="US" class="lang-flag-btn" data-code="us">
+            <span class="lang-label">EN</span>
+            <i class="icon-chevron-down lang-arrow"></i>
+          </button>
+          <div class="lang-dropdown">
+            <div class="lang-dropdown-header">
+              <i class="icon-globe"></i>
+              <span>Select Language</span>
+            </div>
+            <div class="lang-search-wrap">
+              <i class="icon-search"></i>
+              <input type="text" class="lang-search" placeholder="Search language…" autocomplete="off">
+            </div>
+            <div class="lang-list">
+              <div class="lang-item active" data-lang="EN" data-name="English" data-abbr="EN">
+                <img src="assets/img/flags/us.svg" alt="US" class="lang-flag" data-code="us">
+                <div class="lang-info"><span class="lang-name">English</span><span class="lang-region">United
+                    States</span></div>
+                <i class="icon-circle-check lang-check"></i>
+              </div>
+              <div class="lang-item" data-lang="FR" data-name="Français" data-abbr="FR">
+                <img src="assets/img/flags/fr.svg" alt="FR" class="lang-flag" data-code="fr">
+                <div class="lang-info"><span class="lang-name">Français</span><span class="lang-region">France</span>
+                </div>
+              </div>
+              <div class="lang-item" data-lang="DE" data-name="Deutsch" data-abbr="DE">
+                <img src="assets/img/flags/de.svg" alt="DE" class="lang-flag" data-code="de">
+                <div class="lang-info"><span class="lang-name">Deutsch</span><span class="lang-region">Germany</span>
+                </div>
+              </div>
+              <div class="lang-item" data-lang="ES" data-name="Español" data-abbr="ES">
+                <img src="assets/img/flags/es.svg" alt="ES" class="lang-flag" data-code="es">
+                <div class="lang-info"><span class="lang-name">Español</span><span class="lang-region">Spain</span>
+                </div>
+              </div>
+              <div class="lang-item" data-lang="PT" data-name="Português" data-abbr="PT">
+                <img src="assets/img/flags/br.svg" alt="BR" class="lang-flag" data-code="br">
+                <div class="lang-info"><span class="lang-name">Português</span><span class="lang-region">Brazil</span>
+                </div>
+              </div>
+              <div class="lang-item" data-lang="IT" data-name="Italiano" data-abbr="IT">
+                <img src="assets/img/flags/it.svg" alt="IT" class="lang-flag" data-code="it">
+                <div class="lang-info"><span class="lang-name">Italiano</span><span class="lang-region">Italy</span>
+                </div>
+              </div>
+              <div class="lang-item" data-lang="ZH" data-name="中文" data-abbr="ZH">
+                <img src="assets/img/flags/cn.svg" alt="CN" class="lang-flag" data-code="cn">
+                <div class="lang-info"><span class="lang-name">中文</span><span class="lang-region">China</span></div>
+              </div>
+              <div class="lang-item" data-lang="JA" data-name="日本語" data-abbr="JA">
+                <img src="assets/img/flags/jp.svg" alt="JP" class="lang-flag" data-code="jp">
+                <div class="lang-info"><span class="lang-name">日本語</span><span class="lang-region">Japan</span></div>
+              </div>
+              <div class="lang-item" data-lang="KO" data-name="한국어" data-abbr="KO">
+                <img src="assets/img/flags/kr.svg" alt="KR" class="lang-flag" data-code="kr">
+                <div class="lang-info"><span class="lang-name">한국어</span><span class="lang-region">South Korea</span>
+                </div>
+              </div>
+              <div class="lang-item" data-lang="AR" data-name="العربية" data-abbr="AR">
+                <img src="assets/img/flags/sa.svg" alt="SA" class="lang-flag" data-code="sa">
+                <div class="lang-info"><span class="lang-name">العربية</span><span class="lang-region">Saudi
+                    Arabia</span></div>
+              </div>
+              <div class="lang-item" data-lang="HI" data-name="हिन्दी" data-abbr="HI">
+                <img src="assets/img/flags/in.svg" alt="IN" class="lang-flag" data-code="in">
+                <div class="lang-info"><span class="lang-name">हिन्दी</span><span class="lang-region">India</span></div>
+              </div>
+              <div class="lang-item" data-lang="RU" data-name="Русский" data-abbr="RU">
+                <img src="assets/img/flags/ru.svg" alt="RU" class="lang-flag" data-code="ru">
+                <div class="lang-info"><span class="lang-name">Русский</span><span class="lang-region">Russia</span>
+                </div>
+              </div>
+            </div>
+            <div class="lang-no-results"><i class="icon-circle-alert"></i><span>No language found</span></div>
+          </div>
+        </div>
+        <div class="topbar-divider-none"></div>
+        <button class="topbar-btn header-icon" id="themeToggle" title="Toggle theme">
+          <i class="icon-moon" id="themeIcon"></i>
+        </button>
+        <div class="topbar-divider"></div>
+        <button class="topbar-btn header-icon" id="dirToggle" title="Switch to right-to-left">
+          <i class="icon-list-collapse" id="dirIcon"></i>
+        </button>
+        <div class="topbar-divider d-md-block d-none"></div>
+        <div class="topbar-btn-calender d-md-block d-none">
+          <a href="calendar.html" class="topbar-btn header-icon">
+            <i class="icon-calendar-days"></i>
+          </a>
+        </div>
+        <div class="topbar-divider"></div>
+        <div class="topbar-btn-chat">
+          <button class="topbar-btn header-icon" id="chatBtn">
+            <i class="icon-message-square"></i>
+            <span class="notif-badge"></span>
+          </button>
+          <div class="chat-panel" id="chatPanel">
+            <div class="notif-header">
+              <h1 class="page-title">Messages</h1><a href="ai-chat.html" class="btn-text">Open Chat</a>
+            </div>
+            <div class="notif-list">
+              <div class="chat-panel-item unread">
+                <div class="chat-panel-avatar-wrap">
+                  <div class="position-relative"><img class="avatar-gen-img" src="assets/img/avatar/avatar-11.png"
+                      data-size="36" alt="AI Assistant" />
+                    <span class="chat-status-dot online"></span>
+                  </div>
+                </div>
+                <div class="notif-content">
+                  <p class="notif-title">AI Assistant</p>
+                  <p class="notif-desc">Your weekly report is ready to review.</p><span class="notif-time">Just
+                    now</span>
+                </div>
+              </div>
+              <div class="chat-panel-item unread">
+                <div class="chat-panel-avatar-wrap">
+                  <div class="position-relative"><img class="avatar-gen-img" src="assets/img/avatar/avatar-10.png"
+                      data-size="36" alt="Priya Shah" />
+                    <span class="chat-status-dot online"></span>
+                  </div>
+                </div>
+                <div class="notif-content">
+                  <p class="notif-title">Priya Shah</p>
+                  <p class="notif-desc">Haven't seen the build yet, I'll look now.</p><span
+                    class="notif-time">15:52</span>
+                </div>
+              </div>
+              <div class="chat-panel-item">
+                <div class="chat-panel-avatar-wrap">
+                  <img class="avatar-gen-img" src="assets/img/avatar/avatar-10.png" data-size="36" alt="Daniel Cho" />
+                </div>
+                <div class="notif-content">
+                  <p class="notif-title">Daniel Cho</p>
+                  <p class="notif-desc">Checked the API rate limits, all good.</p><span class="notif-time">1 hour
+                    ago</span>
+                </div>
+              </div>
+            </div>
+            <div class="chat-panel-footer">
+              <input type="text" class="chat-panel-input" placeholder="Write a message…">
+              <button class="chat-panel-send" title="Send"><i class="icon-send"></i></button>
+            </div>
+          </div>
+        </div>
+        <div class="topbar-divider"></div>
+        <div class="topbar-btn-notification">
+          <button class="topbar-btn header-icon" id="notifBtn">
+            <i class="icon-bell"></i>
+            <span class="notif-badge"></span>
+          </button>
+          <div class="notif-panel" id="notifPanel">
+            <div class="notif-header">
+              <h1 class="page-title">Notifications</h1><button class="btn-text">Mark all read</button>
+            </div>
+            <div class="notif-tabs">
+              <button class="notif-tab active" data-tab="all">All</button>
+              <button class="notif-tab" data-tab="requests">Requests</button>
+              <button class="notif-tab" data-tab="system">System</button>
+            </div>
+            <div class="notif-list">
+              <div class="notif-item unread" data-tab="requests">
+                <div class="notif-icon bg-primary"><i class="icon-user-plus"></i></div>
+                <div class="notif-content">
+                  <p class="notif-title">Priya Shah requested access</p>
+                  <p class="notif-desc">Wants to join <strong>TechSynergy</strong> workspace</p>
+                  <div class="notif-request-actions">
+                    <button class="btn-notif-decline">Decline</button>
+                    <button class="btn-notif-accept">Accept</button>
+                  </div>
+                  <span class="notif-time">22 min ago</span>
+                </div>
+              </div>
+              <div class="notif-item unread" data-tab="system">
+                <div class="notif-icon bg-primary"><i class="icon-bot"></i></div>
+                <div class="notif-content">
+                  <p class="notif-title">AI Report Ready</p>
+                  <p class="notif-desc">Weekly summary generated</p><span class="notif-time">2 min ago</span>
+                </div>
+              </div>
+              <div class="notif-item unread" data-tab="system">
+                <div class="notif-icon bg-success"><i class="icon-user-plus"></i></div>
+                <div class="notif-content">
+                  <p class="notif-title">New API Key Created</p>
+                  <p class="notif-desc">Production key for TechStart</p><span class="notif-time">15 min ago</span>
+                </div>
+              </div>
+              <div class="notif-item" data-tab="system">
+                <div class="notif-icon bg-info"><i class="icon-paperclip"></i></div>
+                <div class="notif-content">
+                  <p class="notif-title">Ava Peterson uploaded a file</p>
+                  <div class="notif-attachment"><i class="icon-file-spreadsheet"></i><span>Q3-Report.xlsx</span><em>2.6
+                      MB</em></div>
+                  <span class="notif-time">3 hours ago</span>
+                </div>
+              </div>
+              <div class="notif-item" data-tab="system">
+                <div class="notif-icon bg-warning"><i class="icon-triangle-alert"></i></div>
+                <div class="notif-content">
+                  <p class="notif-title">Rate Limit Warning</p>
+                  <p class="notif-desc">GPT-4 at 85% of quota</p><span class="notif-time">1 hour ago</span>
+                </div>
+              </div>
+            </div>
+            <div class="notif-footer notif-footer-split">
+              <a href="#" class="notif-footer-link">Archive all</a>
+              <a href="notifications-page.html">View all notifications</a>
+            </div>
+          </div>
+        </div>
+        <div class="topbar-divider"></div>
+        <div class="topbar-user position-relative">
+          <img class="avatar-gen-img topbar-user-avatar" src="assets/img/avatar/avatar-9.png" data-size="36"
+            alt="Admin User" />
+          <div class="user-dropdown-menu">
+            <div class="user-dropdown-header">
+              <img class="avatar-gen-img udm-avatar" src="assets/img/avatar/avatar-9.png" data-size="40"
+                alt="Admin User" />
+              <div class="udm-info">
+                <p class="user-dropdown-name">Admin User</p>
+                <p class="user-dropdown-email">admin@zentic.ai</p>
+              </div>
+            </div>
+            <a href="pricing.html" class="udm-upgrade">
+              <div class="udm-upgrade-icon"><i class="icon-crown"></i></div>
+              <div class="udm-upgrade-info">
+                <p class="udm-upgrade-title">Upgrade to Pro</p>
+                <p class="udm-upgrade-desc">Unlock advanced AI models & more</p>
+              </div>
+              <i class="icon-chevron-right udm-upgrade-arrow"></i>
+            </a>
+            <div class="udm-body">
+              <a href="profile.html" class="user-dropdown-item"><i class="icon-circle-user"></i><span>My
+                  Profile</span></a>
+              <a href="settings.html" class="user-dropdown-item"><i class="icon-settings"></i><span>Account
+                  Settings</span></a>
+              <a href="notifications-page.html" class="user-dropdown-item">
+                <i class="icon-bell"></i><span>Notifications</span>
+                <span class="udm-badge">5</span>
+              </a>
+              <hr class="user-dropdown-divider">
+              <a href="login.html" class="user-dropdown-item danger"><i class="icon-log-out"></i><span>Sign
+                  Out</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="zentic-content">
+
+      <div class="page-header">
+        <div class="d-flex align-items-center gap-3">
+          <a href="projects-list.html" class="btn-zentic btn-outline btn-icon btn-sm"><i
+              class="icon-arrow-left"></i></a>
+          <div>
+            <h1 class="page-title" id="pjTitle">Website Redesign <span class="badge-zentic badge-cyan badge-dot ms-2">In
+                Progress</span></h1>
+            <p class="page-subtitle" id="pjSubtitle">Nova Cloud Systems · Created Apr 20, 2026</p>
+          </div>
+        </div>
+        <div class="page-header-actions">
+          <a href="edit-project.html" id="editProjectLink" class="btn-zentic btn-white btn-sm"><i class="icon-pen"></i>
+            Edit Project</a>
+          <button class="btn-zentic btn-danger btn-sm" id="deleteProjectBtn" title="Delete" data-action="confirm"
+                      data-confirm="Delete Website Redesign?" data-type="error" data-msg="Project deleted"
+                      data-icon="trash-2"><i class="icon-trash-2"></i> Delete</button>
+        </div>
+      </div>
+
+      <div id="projectNotFound" class="zentic-card d-none">
+        <div class="zentic-card-body text-center py-5">
+          <i class="icon-folder-x fs-32 text-muted mb-3 d-block"></i>
+          <p class="fw-600 mb-1">Project not found</p>
+          <a href="projects-list.html" class="btn-zentic btn-white btn-sm mt-2">Back to Projects</a>
+        </div>
+      </div>
+
+      <div id="projectContent">
+        <div class="row g-3 mb-4">
+          <div class="col-sm-6 col-md-3 col-12">
+            <div class="stat-card">
+              <div class="stat-card-header">
+                <div class="stat-icon purple zentic-bg-purple"><i class="icon-target"></i></div>
+              </div>
+              <div class="stat-value" id="pjProgressStat">25%</div>
+              <div class="stat-label">Progress</div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-md-3 col-12">
+            <div class="stat-card">
+              <div class="stat-card-header">
+                <div class="stat-icon cyan zentic-bg-cyan"><i class="icon-wallet"></i></div>
+              </div>
+              <div class="stat-value" id="pjBudgetStat">$45,000</div>
+              <div class="stat-label">Budget</div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-md-3 col-12">
+            <div class="stat-card">
+              <div class="stat-card-header">
+                <div class="stat-icon orange zentic-bg-orange"><i class="icon-calendar-clock"></i></div>
+              </div>
+              <div class="stat-value" id="pjDeadlineStat">Jul 31, 2026</div>
+              <div class="stat-label">Deadline</div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-md-3 col-12">
+            <div class="stat-card">
+              <div class="stat-card-header">
+                <div class="stat-icon green zentic-bg-green"><i class="icon-list-checks"></i></div>
+              </div>
+              <div class="stat-value" id="pjTaskStat">4</div>
+              <div class="stat-label">Tasks</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="settings-tabs mb-4">
+          <button class="settings-tab active" data-tab="overview"><i class="icon-circle-user"></i> Overview</button>
+          <button class="settings-tab" data-tab="tasks"><i class="icon-kanban"></i> Tasks</button>
+          <button class="settings-tab" data-tab="team"><i class="icon-users-round"></i> Team</button>
+        </div>
+
+        <div class="settings-panel active" id="tab-overview">
+          <div class="zentic-card">
+            <div class="zentic-card-header">
+              <h2 class="card-title mb-0">Project Overview</h2>
+            </div>
+            <div class="zentic-card-body">
+              <p class="text-sm mb-4" id="pjDescriptionText">Full redesign of the marketing site with a new design
+                system.</p>
+              <div class="row g-3">
+                <div class="col-md-3 col-6">
+                  <p class="text-xs text-muted mb-1">Client</p>
+                  <p class="fw-600 mb-0" id="pjClientText">Nova Cloud Systems</p>
+                </div>
+                <div class="col-md-3 col-6">
+                  <p class="text-xs text-muted mb-1">Start Date</p>
+                  <p class="fw-600 mb-0" id="pjStartText">May 1, 2026</p>
+                </div>
+                <div class="col-md-3 col-6">
+                  <p class="text-xs text-muted mb-1">End Date</p>
+                  <p class="fw-600 mb-0" id="pjEndText">Jul 31, 2026</p>
+                </div>
+                <div class="col-md-3 col-6">
+                  <p class="text-xs text-muted mb-1">Priority</p>
+                  <p class="mb-0"><span class="badge-zentic badge-cyan" id="pjPriorityBadge">Medium</span></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="settings-panel" id="tab-tasks">
+          <div class="d-flex justify-content-end mb-3">
+            <a href="add-task.html" id="addTaskLink" class="btn-zentic btn-ai btn-sm"><i class="icon-plus"></i> Add
+              Task</a>
+          </div>
+          <div class="kanban-board" id="projectTaskBoard">
+            <div class="kanban-col">
+              <div class="kanban-col-header kanban-secondary-bg"><span>To Do (2)</span></div>
+              <div class="kanban-col-body" data-status="To Do">
+                <div class="kanban-card" draggable="true" data-task-id="task-2003">
+                  <p class="kanban-card-title"><a href="task-details.html" class="text-reset">Cross-browser QA pass</a>
+                  </p>
+                  <p class="kanban-card-desc">Due Jul 10, 2026</p>
+                  <div class="kanban-card-footer"><span class="badge-zentic badge-purple text-xs">Low</span><img
+                      class="avatar-gen-img" src="assets/img/avatar/avatar-2.png" data-size="24" alt="Daniel Cho"></div>
+                </div>
+                <div class="kanban-card" draggable="true" data-task-id="task-h2eib832">
+                  <p class="kanban-card-title"><a href="task-details.html" class="text-reset">vvvv</a>
+                  </p>
+                  <p class="kanban-card-desc">Due </p>
+                  <div class="kanban-card-footer"><span class="badge-zentic badge-purple text-xs">Low</span><img
+                      class="avatar-gen-img" src="assets/img/avatar/avatar-1.png" data-size="24" alt="Priya Shah"></div>
+                </div>
+              </div>
+            </div>
+            <div class="kanban-col">
+              <div class="kanban-col-header kanban-primary-bg"><span>In Progress (1)</span></div>
+              <div class="kanban-col-body" data-status="In Progress">
+                <div class="kanban-card" draggable="true" data-task-id="task-2002">
+                  <p class="kanban-card-title"><a href="task-details.html" class="text-reset">Implement
+                      responsive navbar</a></p>
+                  <p class="kanban-card-desc">Due Jun 25, 2026</p>
+                  <div class="kanban-card-footer"><span class="badge-zentic badge-purple text-xs">Medium</span><img
+                      class="avatar-gen-img" src="assets/img/avatar/avatar-2.png" data-size="24" alt="Daniel Cho"></div>
+                </div>
+              </div>
+            </div>
+            <div class="kanban-col">
+              <div class="kanban-col-header kanban-primary-bg"><span>In Review (0)</span></div>
+              <div class="kanban-col-body" data-status="In Review"></div>
+            </div>
+            <div class="kanban-col">
+              <div class="kanban-col-header kanban-badge-success"><span>Done (1)</span></div>
+              <div class="kanban-col-body" data-status="Done">
+                <div class="kanban-card" draggable="true" data-task-id="task-2001">
+                  <p class="kanban-card-title"><a href="task-details.html" class="text-reset">Design
+                      homepage wireframes</a></p>
+                  <p class="kanban-card-desc">Due May 20, 2026</p>
+                  <div class="kanban-card-footer"><span class="badge-zentic badge-purple text-xs">Medium</span><img
+                      class="avatar-gen-img" src="assets/img/avatar/avatar-1.png" data-size="24" alt="Priya Shah"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="settings-panel" id="tab-team">
+          <div class="zentic-card">
+            <div class="zentic-card-header">
+              <h2 class="card-title mb-0">Project Team</h2>
+            </div>
+            <div class="zentic-card-body">
+              <div class="row g-3" id="pjTeamList">
+                <div class="col-md-4 col-sm-6">
+                  <div class="d-flex align-items-center gap-3 p-3 info-box-bg rounded-3"><img class="avatar-gen-img"
+                      src="assets/img/avatar/avatar-1.png" data-size="44" alt="Priya Shah">
+                    <div class="min-w-0">
+                      <p class="fw-700 mb-0 text-truncate">Priya Shah</p>
+                      <p class="text-xs text-muted mb-0">Product Designer</p>
+                      <p class="text-xs text-muted mb-0">1 active task(s)</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                  <div class="d-flex align-items-center gap-3 p-3 info-box-bg rounded-3"><img class="avatar-gen-img"
+                      src="assets/img/avatar/avatar-2.png" data-size="44" alt="Daniel Cho">
+                    <div class="min-w-0">
+                      <p class="fw-700 mb-0 text-truncate">Daniel Cho</p>
+                      <p class="text-xs text-muted mb-0">Frontend Developer</p>
+                      <p class="text-xs text-muted mb-0">4 active task(s)</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+
+    <footer class="zentic-footer">
+      <span>&copy; 2026 <strong>Zentic </strong>. All rights reserved.</span>
+      <ul class="d-flex align-items-center mb-0 list-unstyled gap-4">
+        <li><a href="#">About</a></li>
+        <li><a href="#">Support</a></li>
+      </ul>
+    </footer>
+    <button class="back-to-top visible" id="backToTop" aria-label="Back to top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+        stroke-linejoin="round">
+        <polyline points="18 15 12 9 6 15"></polyline>
+      </svg>
+    </button>
+  </div>
+
+  <script src="assets/js/vendor/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/vendor/chart.umd.min.js"></script>
+  <script src="assets/js/zentic.js"></script>
+  <script src="assets/js/charts.js"></script>
+
+</body>
+
+
+<!-- Mirrored from https://html.themiverse.com/zentic-demo/project-details.html by HTTrack Website Copier/3.x [XR&CO], Thu, 24 Dec 2026 10:39:14 GMT -->
+</html>
